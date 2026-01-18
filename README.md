@@ -1,2 +1,4 @@
-# Risk-Assessment
-This a risk assessment report on AcmeCloud Saas platform
+# Risk Assessment Report – AcmeCloud SaaS Platform
+This risk assessment identified eight credible security threats across five critical information assets within the AcmeCloud SaaS environment. Of these threats, four were classified as High or Critical, requiring immediate attention. The most significant risks include malware propagation across employee endpoints (T7) and ransomware-driven database corruption (T5).
+Key recommendations include the deployment of endpoint detection and response (EDR), acceleration of patch management cycles, implementation of a web application firewall (WAF), and the adoption of immutable offsite backups. When fully implemented, these controls are projected to reduce overall residual risk by approximately 60%, while significantly strengthening AcmeCloud’s compliance posture ahead of its upcoming ISO 27001 audit.
+
